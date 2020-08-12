@@ -69,7 +69,8 @@ Example:
 
 After SAVE, a ini file will be created under ~/.intel/.civ/civ-1.ini
 
-### 6. Flash virtual disk if need
+### 6. Flash virtual disk if required
+>If the virtual disk image is already flashed, you can skip this step.
 ```bash
 $ vm-manager -f civ-1
 ```
@@ -83,13 +84,14 @@ $ sudo vm-manager -b civ-1
 $ sudo vm-manager -l
 ```
 
-### 9. Stop Guest(force)
+### 9. Stop Guest
+This command will force to quit the guest
 ```bash
 $ sudo vm-manager -q civ-1
 ```
 
-### 10. Other useful command
-#### Import a existing config file
+### 10. Other useful commands
+#### Import an existing config file
 ```bash
 $ vm-manager -i civ2.ini
 ```
