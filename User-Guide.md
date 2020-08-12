@@ -24,14 +24,15 @@ $ cp ~/setup/OVMF.fd ~/caas1/
 ### 3. Install vm-manager
 #### Method 1 -- Download [release package](https://github.com/YadongQi/vm_manager/releases)
 ```bash
-$ sudo dpkg -i vm-manager_vx.y.z_$OS_VER.deb
+$ sudo dpkg -i vm-manager_vx.y.z_$OS_VER.deb #sudo apt-get install ./vm-manager_vx.y.z_$OS_VER.deb
 ```
+
 #### Method 2 -- Build and install from source:
 ```bash
 $ #Get source code from https://github.com/projectceladon/vm_manager.git
 $ sudo apt-get install --yes make libglib2.0-dev libncurses-dev libuuid1 uuid-dev libjson-c-dev devscripts build-essential lintian debhelper
 $ debuild -b
-$ sudo dpkg -i ../vm-manager-x.y.z_*.deb
+$ sudo dpkg -i ../vm-manager-x.y.z_*.deb #or sudo apt-get install ../vm-manager-x.y.z_*.deb
 ```
 
 ### 4. Usages
