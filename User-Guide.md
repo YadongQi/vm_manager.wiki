@@ -6,12 +6,14 @@
 
 
 ## Tutorial
-### 1. Setup Prerequisites for Host Environment
+### 1. Prerequisites setup for Host Environment
+Download [celadon release](https://github.com/projectceladon/celadon-binary), e.g.: [CIV_00.20.02.24_A10](https://github.com/projectceladon/celadon-binary/blob/master/CIV_00.20.02.24_A10/caas-releasefiles-userdebug.tar.gz)
 ```bash
 $ mkdir ~/setup/
-$ #Download release tarball from internal/external and extract it.
+$ #Put release tarball under ~/setup/.
 $ cd ~/setup
-$sudo -E ./scripts/setup_host.sh
+$ tar zxvf caas-releasefiles-userdebug.tar.gz
+$ sudo -E ./scripts/setup_host.sh
 ```
 ### 2. Create a new folder to hold guest specified resources
 ```bash
