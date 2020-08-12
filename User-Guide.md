@@ -68,8 +68,9 @@ $ vm-manager -c
 ```
 Fill all required fields and save. (currently flashfiles and extra fields are optional, all other fields must be filled)
 Example:
+![TUI](https://user-images.githubusercontent.com/35018399/89978709-bbb06880-dca0-11ea-91e2-a2afbb66c65e.png)
 
-After SAVE, a ini file will be created under ~/.intel/.civ/civ-1.ini
+After **SAVE**, a ini file will be created under ~/.intel/.civ/civ-1.ini
 
 ### 6. Flash virtual disk if required
 >If the virtual disk image is already flashed, you can skip this step.
