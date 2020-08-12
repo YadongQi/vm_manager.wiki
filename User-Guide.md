@@ -18,7 +18,7 @@ $ sudo -E ./scripts/setup_host.sh
 ### 2. Create a new folder to hold guest specified resources
 ```bash
 $ mkdir ~/caas1
-$ cp ~/setup/qemu-4.2.0/roms/edk2/Build/DEBUG_GCC5/FV/OVMF.fd ~/caas1/
+$ cp ~/setup/OVMF.fd ~/caas1/
 ```
 
 ### 3. Install vm-manager
