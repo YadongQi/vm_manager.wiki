@@ -1,5 +1,3 @@
-# CiV VM Manager User Guide
-
 **Verified on:**  
 >Hardware: KBL-NUC/CML-NUL  
 >OS: Ubuntu18.04/Ubuntu20.04
