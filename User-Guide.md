@@ -93,17 +93,17 @@ $ sudo vm-manager -q civ-1
 ```
 
 ### 10. Other useful commands
-#### Import an existing config file
+##### Import an existing config file
 ```bash
 $ vm-manager -i civ2.ini
 ```
 
-#### Delete a CiV config
+##### Delete a CiV config
 ```bash
 $ vm-manager -d civ-1
 ```
 
-#### Update/Modify a CiV config
+##### Update/Modify a CiV config
 ```bash
 $ vm-manager -u civ-1
 ```
